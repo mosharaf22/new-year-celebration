@@ -1,0 +1,134 @@
+body{
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-family: "Merriweather", serif;
+  margin: 0px 0px;
+}
+.header{
+    background: linear-gradient(180.00deg, rgba(7, 2, 17, 1),rgba(7, 2, 17, 0) 100%);
+    background-image: url(/B9A1-New-Year-New-Mission/resources/Banner\ Image.png);
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    margin: 50px 120px;
+}
+.banner-contain{
+    padding: 170px 330px;
+    text-align: center;
+    justify-content: center;
+}
+.text-primary-color{
+    color: rgba(255, 0, 0, 1);
+    font-family: Inter;
+    font-style: Bold;
+    font-weight: 700;
+}
+.offer{
+    text-align: center;
+    justify-content: center;
+}
+.midnight-party{
+    background: linear-gradient(180.00deg, rgba(7, 2, 17, 1),rgba(7, 2, 17, 0) 100%);
+    background-image: url(/B9A1-New-Year-New-Mission/resources/Vectorrr.png);
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    margin: 50px 120px;
+    display: flex;
+    gap: 50px;
+}
+.banner-2{
+    color: rgba(255, 255, 255, 1);
+    font-family: Merriweather;
+    font-weight: 900;
+    text-align: left;
+    justify-content: center;
+    padding: 120px 120px 0 120px;
+}
+.banner-2-img{
+    padding: 70px 150px;
+}
+.btn-primary{
+    font-weight: 700;
+    color: var(--White Color, rgba(255, 255, 255, 1));
+    font-style: Bold;
+    padding: 20px 20px;
+    border-radius: 5px;
+    background: rgba(253, 110, 10, 1);
+    color: white;
+    border-color: white;
+}
+.hotel{
+    width: 1320px;
+    height: 482px;
+    border-radius: 16px;
+    background: linear-gradient(180.00deg, rgba(255, 0, 0, 0.1),rgba(255, 0, 0, 0) 100%);
+    text-align: center;
+    margin: 0 120px;
+    height: 200px;
+}
+.park-hotel{
+    padding-top: 100px;
+}
+.best-offer{
+    display: flex;
+    margin: 250px 120px;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: center;
+    background: rgba(255, 255, 255, 1);
+}
+.function{
+    text-align: center;
+    justify-content: center;
+    margin: 0 120px;
+}
+.resources{
+    display: flex;
+    margin: 0 120px;
+    background-image: url(/B9A1-New-Year-New-Mission/resources/Rectangle\ 2.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+.best-gift{
+    margin: 120px 120px;
+}
+.web-image :hover{
+    animation: small-big;
+    animation-duration: 5s;
+    animation-iteration-count: 5;
+}
+
+@keyframes small-big{
+    0%{
+        transform: scale(1.0);
+    }
+    50%{
+        transform: scale(1.5);
+    }
+    100%{
+        transform: scale(0.7);
+    }
+}
+.Newsletter{
+    border-radius: 16px;
+    background: rgba(255, 0, 0, 0.05);
+    padding: 80px 220px;
+    text-align: center;
+    justify-content: center;
+    margin: 0 120px;
+}
+#email{
+    padding: 19px 50px;
+    border-radius: 16px;
+    background: rgba(255, 0, 0, 0.05);
+}
+.big-building{
+    display: flex;
+    justify-content: space-between;
+    padding: 120px 120px;
+    color: white;
+}
+.footer{
+    text-align: center;
+    margin-top: 120px;
+    background: rgba(7, 2, 17, 1);
+}
